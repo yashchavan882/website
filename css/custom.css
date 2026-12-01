@@ -1,0 +1,5 @@
+/* Owl carousels were frozen snapshots of the React build; show all cards as a responsive grid instead. */
+.owl-carousel .owl-stage { transform: none !important; width: auto !important; display: grid; gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.owl-carousel .owl-item { width: auto !important; margin: 0 !important; }
+.owl-carousel .owl-item.cloned, .owl-carousel .owl-nav, .owl-carousel .owl-dots { display: none !important; }
